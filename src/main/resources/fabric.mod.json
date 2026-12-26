@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "crescent",
+  "version": "1.0.0",
+  "name": "Crescent Client",
+  "environment": "client",
+  "entrypoints": { "client": ["crescent.Crescent"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.1", "fabric-api": "*" }
+}
